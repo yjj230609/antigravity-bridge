@@ -8,7 +8,7 @@ It reads the `port` and `csrfToken` exported by the `google.google-antigravity` 
 
 ```sh
 node build.js
-code --install-extension antigravity-bridge-0.1.0.vsix --force
+code --install-extension antigravity-bridge-0.1.1.vsix --force
 ```
 
 Reload the VS Code window after installing. Commands:

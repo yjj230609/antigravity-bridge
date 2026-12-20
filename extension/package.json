@@ -2,9 +2,10 @@
   "name": "antigravity-bridge",
   "displayName": "Antigravity Bridge",
   "description": "Companion extension for antigravity-bridge: exposes the local Antigravity hub port and token to the MCP bridge.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "local",
   "license": "MIT",
+  "icon": "icon.png",
   "author": "yjj230609",
   "repository": {
     "type": "git",

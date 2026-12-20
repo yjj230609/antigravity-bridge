@@ -26,7 +26,7 @@ Build and install the companion extension:
 
 ```sh
 node extension/build.js
-code --install-extension extension/antigravity-bridge-0.1.0.vsix --force
+code --install-extension extension/antigravity-bridge-0.1.1.vsix --force
 ```
 
 Reload the VS Code window. With Antigravity active, `~/.antigravity-bridge/hub.json` should be created and refreshed every 2 seconds.
