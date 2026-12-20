@@ -1,0 +1,13 @@
+node_modules/
+*.vsix
+*.exe
+*.log
+.DS_Store
+.claude/
+.mcp.json
+hub.json
+state.json
+relay.jsonl
+relay-cursors.json
+check_google_route.sh
+__pycache__/

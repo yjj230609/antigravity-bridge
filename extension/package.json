@@ -1,0 +1,40 @@
+{
+  "name": "antigravity-bridge",
+  "displayName": "Antigravity Bridge",
+  "description": "Companion extension for antigravity-bridge: exposes the local Antigravity hub port and token to the MCP bridge.",
+  "version": "0.1.0",
+  "publisher": "local",
+  "license": "MIT",
+  "author": "yjj230609",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yjj230609/antigravity-bridge.git",
+    "directory": "extension"
+  },
+  "bugs": {
+    "url": "https://github.com/yjj230609/antigravity-bridge/issues"
+  },
+  "homepage": "https://github.com/yjj230609/antigravity-bridge#readme",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "antigravityBridge.refresh",
+        "title": "Antigravity Bridge: Refresh hub info"
+      },
+      {
+        "command": "antigravityBridge.status",
+        "title": "Antigravity Bridge: Show status"
+      }
+    ]
+  }
+}
